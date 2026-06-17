@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, type Variants } from "framer-motion";
 import { Globe } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -37,7 +37,7 @@ export default function LanguageSwitcher() {
     return segments.join("/");
   };
 
-  const scrollVariants = {
+  const scrollVariants: Variants = {
     hidden: { height: 0, opacity: 0, scaleY: 0, transformOrigin: "top" },
     visible: { 
       height: "auto", 
