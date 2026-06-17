@@ -1,0 +1,68 @@
+{
+  "navLinks": [
+    { "name": "Home", "href": "/#hero" },
+    { "name": "About", "href": "/#about" },
+    { "name": "Projects", "href": "/#projects" },
+    { "name": "Contact", "href": "/#contact" }
+  ],
+  "hero": {
+    "name": "LI BAI",
+    "titles": "Poet Immortal / Tea Artist",
+    "ctaText": "Begin the journey"
+  },
+  "about": {
+    "heading": "About Me",
+    "paragraphs": [
+      "I am a wanderer drifting in the digital realm, harboring a fierce passion for the beauty of programming art and system architecture design.",
+      "Like grinding ink and brewing tea, every line of code requires tranquility, meticulousness, and patience. I believe that a true masterpiece must not only solve practical problems but also bring profound aesthetic emotions to the beholder."
+    ],
+    "skillsHeading": "- ARTS -",
+    "skills": [
+      { "name": "Calligraphy", "subtitle": "Typography" },
+      { "name": "Tea Ceremony", "subtitle": "State Mngmt." },
+      { "name": "Zither & Chess", "subtitle": "UI/UX Design" },
+      { "name": "Poetry & Painting", "subtitle": "Framer Motion" },
+      { "name": "Swordsmanship", "subtitle": "Next.js" },
+      { "name": "Lightweight Skill", "subtitle": "Tailwind CSS" }
+    ]
+  },
+  "projectsGallery": {
+    "heading": "Rare Treasures",
+    "subheading": "(Featured Projects)",
+    "viewAllText": "View All Projects",
+    "items": [
+      {
+        "title": "Tavern E-Commerce",
+        "description": "An online trading platform with the rich style of an ancient inn, featuring an interface as intuitive as a painting."
+      },
+      {
+        "title": "Pavilion of Paintings AI",
+        "description": "An artificial intelligence system that assists in restoring and automatically generating unique ink wash paintings."
+      },
+      {
+        "title": "Meridian CMS",
+        "description": "A flexible content management system where data flows as smoothly as energy through the body's meridians."
+      },
+      {
+        "title": "Go Manual App",
+        "description": "A mobile application that helps store, analyze, and track classic games of Go and Chinese Chess."
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Leave a Trace",
+    "sealText": "Send",
+    "sealSubText": "SUBMIT",
+    "successHeading": "The secret letter has been kept",
+    "successMessage": "Thank you, soulmate, for visiting and leaving your mark. I will reply as soon as possible."
+  },
+  "footer": {
+    "name": "LI BAI",
+    "message": "Woven with passion and the art of coding."
+  },
+  "seo": {
+    "title": "Li Bai | Poet & Tea Master",
+    "description": "Portfolio of Li Bai, inspired by ancient Chinese aesthetics and ink wash painting.",
+    "keywords": ["Li Bai", "Portfolio", "Ancient Chinese", "Ink wash", "Programming", "Tea Master", "Next.js", "React"]
+  }
+}

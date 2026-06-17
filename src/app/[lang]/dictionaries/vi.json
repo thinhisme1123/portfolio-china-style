@@ -1,0 +1,68 @@
+{
+  "navLinks": [
+    { "name": "Trang Chủ", "href": "/#hero" },
+    { "name": "Giới Thiệu", "href": "/#about" },
+    { "name": "Dự Án", "href": "/#projects" },
+    { "name": "Liên Hệ", "href": "/#contact" }
+  ],
+  "hero": {
+    "name": "LÝ BẠCH",
+    "titles": "Thi Tiên / Nghệ Sĩ Trà Đạo",
+    "ctaText": "Khám phá chặng đường"
+  },
+  "about": {
+    "heading": "Về Tại Hạ",
+    "paragraphs": [
+      "Tại hạ là một kẻ lãng khách trôi dạt trong thế giới kỹ thuật số, mang trong mình niềm đam mê mãnh liệt với cái đẹp của nghệ thuật lập trình và thiết kế kiến trúc hệ thống.",
+      "Giống như việc mài mực, pha trà, mỗi dòng code được viết ra đều đòi hỏi sự tĩnh tâm, tỉ mỉ và nhẫn nại. Tại hạ tin rằng một tác phẩm chân chính không chỉ giải quyết vấn đề thực tại mà còn phải mang lại cảm xúc thẩm mỹ sâu sắc cho người thưởng ngoạn."
+    ],
+    "skillsHeading": "- SỞ HỌC -",
+    "skills": [
+      { "name": "Thư Pháp", "subtitle": "Typography" },
+      { "name": "Trà Đạo", "subtitle": "State Mngmt." },
+      { "name": "Cầm Kỳ", "subtitle": "UI/UX Design" },
+      { "name": "Thi Họa", "subtitle": "Framer Motion" },
+      { "name": "Kiếm Pháp", "subtitle": "Next.js" },
+      { "name": "Khinh Công", "subtitle": "Tailwind CSS" }
+    ]
+  },
+  "projectsGallery": {
+    "heading": "Kỳ Trân Dị Bảo",
+    "subheading": "(Dự Án Nổi Bật)",
+    "viewAllText": "Xem Tất Cả Dự Án",
+    "items": [
+      {
+        "title": "Tửu Lầu E-Commerce",
+        "description": "Nền tảng giao thương trực tuyến mang đậm phong cách quán trọ cổ đại, giao diện trực quan như một bức họa."
+      },
+      {
+        "title": "Họa Các AI",
+        "description": "Hệ thống trí tuệ nhân tạo hỗ trợ phục chế và tự động tạo ra các bức họa thủy mặc độc bản."
+      },
+      {
+        "title": "Kinh Mạch CMS",
+        "description": "Hệ thống quản trị nội dung linh hoạt, luồng dữ liệu luân chuyển trơn tru như kinh mạch trong cơ thể."
+      },
+      {
+        "title": "Kỳ Phổ App",
+        "description": "Ứng dụng di động giúp lưu trữ, phân tích và theo dõi các ván cờ vây, cờ tướng kinh điển."
+      }
+    ]
+  },
+  "contact": {
+    "heading": "Lưu Bút",
+    "sealText": "送",
+    "sealSubText": "GỬI",
+    "successHeading": "Mật thư đã được lưu giữ",
+    "successMessage": "Cảm tạ tri kỷ đã ghé thăm và lưu lại nét bút. Tại hạ sẽ hồi âm trong thời gian sớm nhất."
+  },
+  "footer": {
+    "name": "LÝ BẠCH",
+    "message": "Tác phẩm được dệt nên bởi đam mê và nghệ thuật mã hóa."
+  },
+  "seo": {
+    "title": "Lý Bạch | Thi Tiên & Nghệ Sĩ Trà Đạo",
+    "description": "Danh mục đầu tư của Lý Bạch, lấy cảm hứng từ vẻ đẹp cổ trang và nghệ thuật thủy mặc.",
+    "keywords": ["Lý Bạch", "Portfolio", "Cổ trang", "Thủy mặc", "Lập trình", "Trà đạo", "Next.js", "React"]
+  }
+}

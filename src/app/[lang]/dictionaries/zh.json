@@ -1,0 +1,68 @@
+{
+  "navLinks": [
+    { "name": "首页", "href": "/#hero" },
+    { "name": "关于", "href": "/#about" },
+    { "name": "项目", "href": "/#projects" },
+    { "name": "联系", "href": "/#contact" }
+  ],
+  "hero": {
+    "name": "李白",
+    "titles": "诗仙 / 茶道艺术家",
+    "ctaText": "探索旅程"
+  },
+  "about": {
+    "heading": "关于在下",
+    "paragraphs": [
+      "在下是一名在数字世界中漂泊的游子，对编程艺术和系统架构设计之美怀有强烈的热情。",
+      "就像研墨泡茶一样，写出的每一行代码都需要平静、细致和耐心。在下相信，一件真正的杰作不仅要解决现实问题，还要给观赏者带来深刻的审美情感。"
+    ],
+    "skillsHeading": "- 所学 -",
+    "skills": [
+      { "name": "书法", "subtitle": "Typography" },
+      { "name": "茶道", "subtitle": "State Mngmt." },
+      { "name": "琴棋", "subtitle": "UI/UX Design" },
+      { "name": "诗画", "subtitle": "Framer Motion" },
+      { "name": "剑法", "subtitle": "Next.js" },
+      { "name": "轻功", "subtitle": "Tailwind CSS" }
+    ]
+  },
+  "projectsGallery": {
+    "heading": "奇珍异宝",
+    "subheading": "(精选项目)",
+    "viewAllText": "查看所有项目",
+    "items": [
+      {
+        "title": "酒楼电商",
+        "description": "具有浓郁古代客栈风格的在线交易平台，界面如画般直观。"
+      },
+      {
+        "title": "画阁 AI",
+        "description": "一个人工智能系统，协助修复并自动生成独一无二的水墨画。"
+      },
+      {
+        "title": "经脉 CMS",
+        "description": "灵活的内容管理系统，数据流转如人体经脉般顺畅。"
+      },
+      {
+        "title": "棋谱 App",
+        "description": "一款帮助存储、分析和跟踪经典围棋与象棋对局的移动应用。"
+      }
+    ]
+  },
+  "contact": {
+    "heading": "留言",
+    "sealText": "送",
+    "sealSubText": "发送",
+    "successHeading": "密信已保存",
+    "successMessage": "感谢知音造访并留下笔墨。在下将尽快回信。"
+  },
+  "footer": {
+    "name": "李白",
+    "message": "由热情与编码艺术编织而成。"
+  },
+  "seo": {
+    "title": "李白 | 诗仙与茶道艺术家",
+    "description": "李白的作品集，灵感来自中国古代美学和水墨画艺术。",
+    "keywords": ["李白", "作品集", "古代美学", "水墨画", "编程", "茶道", "Next.js", "React"]
+  }
+}

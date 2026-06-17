@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F9F6F0; /* Rice paper */
+  --foreground: #1a1a1a; /* Ink Black */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-cinnabar: #C9372C; /* Cinnabar Red */
+  --color-imperial: #D4AF37; /* Imperial Gold */
+  --color-ink: #1a1a1a; /* Ink Black */
+  
+  --font-serif: var(--font-noto-serif), ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: var(--font-noto-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
