@@ -106,7 +106,7 @@ export default async function RootLayout(
         <Navbar data={dict} currentLang={lang} />
         {props.children}
         <Footer data={dict.footer} />
-        <AudioPlayer />
+        <AudioPlayer splashData={dict.splash} />
       </body>
     </html>
   );

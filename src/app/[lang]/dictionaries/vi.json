@@ -64,5 +64,8 @@
     "title": "Lý Bạch | Thi Tiên & Nghệ Sĩ Trà Đạo",
     "description": "Danh mục đầu tư của Lý Bạch, lấy cảm hứng từ vẻ đẹp cổ trang và nghệ thuật thủy mặc.",
     "keywords": ["Lý Bạch", "Portfolio", "Cổ trang", "Thủy mặc", "Lập trình", "Trà đạo", "Next.js", "React"]
+  },
+  "splash": {
+    "enterText": "Chạm để bước vào"
   }
 }

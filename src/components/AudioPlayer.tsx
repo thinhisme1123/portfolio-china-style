@@ -1,11 +1,14 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import { Music } from "lucide-react";
+import SplashScreen from "./SplashScreen";
+import type { SplashData } from "@/config/portfolioData";
 
-export default function AudioPlayer() {
+export default function AudioPlayer({ splashData }: { splashData?: SplashData }) {
   const [isPlaying, setIsPlaying] = useState(false);
+  const [showSplash, setShowSplash] = useState(true);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
   useEffect(() => {
@@ -35,11 +38,30 @@ export default function AudioPlayer() {
     setIsPlaying(!isPlaying);
   };
 
+  const handleSplashEnter = () => {
+    setShowSplash(false);
+    if (!audioRef.current) return;
+    audioRef.current.play().catch((err) => {
+      console.error("Audio playback failed on enter:", err);
+    });
+    setIsPlaying(true);
+  };
+
   return (
-    <div className="fixed bottom-6 left-6 z-50">
-      <div className="relative">
-        {/* Ripple Effects for playing state */}
-        {isPlaying && (
+    <>
+      <AnimatePresence>
+        {showSplash && (
+          <SplashScreen 
+            onEnter={handleSplashEnter} 
+            enterText={splashData?.enterText || "Chạm để bước vào"} 
+          />
+        )}
+      </AnimatePresence>
+
+      <div className="fixed bottom-6 left-6 z-50">
+        <div className="relative">
+          {/* Ripple Effects for playing state */}
+          {isPlaying && (
           <>
             <motion.div
               className="absolute inset-0 rounded-full border border-[var(--color-imperial)]"
@@ -100,5 +122,6 @@ export default function AudioPlayer() {
         </button>
       </div>
     </div>
+    </>
   );
 }

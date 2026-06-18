@@ -64,5 +64,8 @@
     "title": "Li Bai | Poet & Tea Master",
     "description": "Portfolio of Li Bai, inspired by ancient Chinese aesthetics and ink wash painting.",
     "keywords": ["Li Bai", "Portfolio", "Ancient Chinese", "Ink wash", "Programming", "Tea Master", "Next.js", "React"]
+  },
+  "splash": {
+    "enterText": "Tap to enter"
   }
 }

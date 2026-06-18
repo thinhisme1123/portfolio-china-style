@@ -55,6 +55,10 @@ export interface SeoData {
   keywords: string[];
 }
 
+export interface SplashData {
+  enterText: string;
+}
+
 export interface PortfolioData {
   navLinks: NavigationLink[];
   hero: HeroData;
@@ -63,4 +67,5 @@ export interface PortfolioData {
   contact: ContactData;
   footer: FooterData;
   seo: SeoData;
+  splash: SplashData;
 }
